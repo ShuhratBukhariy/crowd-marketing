@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Крауд Маркетинг — Профессиональное продвижение сайтов</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link rel="stylesheet" href="style.css" />
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						fontFamily: {
+							sans: [
+								'Montserrat',
+								'-apple-system',
+								'BlinkMacSystemFont',
+								'Segoe UI',
+								'sans-serif',
+							],
+						},
+						colors: {
+							primary: 'var(--color-primary)',
+							'primary-dark': 'var(--color-primary-dark)',
+							'primary-light': 'var(--color-primary-light)',
+							secondary: 'var(--color-secondary)',
+							accent: 'var(--color-accent)',
+							dark: 'var(--color-dark)',
+							light: 'var(--color-light)',
+							muted: 'var(--color-muted)',
+						},
+					},
+				},
+			}
+		</script>
+	</head>
+	<body class="bg-white text-dark font-sans">
+		<!--
+			Sahifa bo'limlari `sections/` papkasidan dinamik yuklanadi.
+			Tartib `main.js` dagi SECTIONS massivida belgilangan.
+		-->
+		<div id="app"></div>
+
+		<script src="main.js"></script>
+	</body>
+</html>
